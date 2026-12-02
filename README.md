@@ -43,33 +43,43 @@ Open `http://localhost:5173`.
 
 Set `GEMINI_API_KEY` in `.env`. Screenshots are transcribed only; they are not classified by Gemini.
 
-### Fine-tune and evaluate with a labeled dataset
+### Indicator annotation and evaluation
 
-The web app analyzes one conversation at a time. To fine-tune the optional contextual classifier, prepare a UTF-8 CSV with one row per conversation. The current HARAYA dataset schema is:
+HARAYA's primary research workflow is to annotate indicators in context and evaluate the indicator detector, rather than treating a direct category label as the training target. Use `backend/data/indicator_dataset_template.jsonl`; each line is one complete conversation in JSON Lines format. Keep each message's speaker and order.
 
-```text
-conversation_id,conversation,normalized_text,language,gender_target,sexual_content,physical_harm,intimidation,repeated_contact,after_refusal,monitoring_pursuit,misogynistic,sexist,homophobic,transphobic,actual_disclosure,threatened_disclosure,final_label,source_type
+Annotate each indicator as `1` (present in context), `0` (absent with enough context to judge), or `null` (unclear). Annotations are conversation-level. The evaluator ignores `null`, missing indicators, and conversations not marked `adjudicated`. `electronic_communication` is excluded because the application sets it from the input channel, not from conversation evidence. `evidence` can map indicator IDs to supporting message IDs and notes. Use pseudonymous conversation IDs and source groups; do not put names, handles, phone numbers, or other identifying details in the file.
+
+Example record:
+
+```json
+{"conversation_id":"chat-001","messages":[{"speaker":"User A","text":"Please stop messaging me."},{"speaker":"User B","text":"I will keep contacting you."}],"annotations":{"continued_after_refusal":1,"repeated_communication":0,"intimidation":0},"evidence":{"continued_after_refusal":["m1","m2"]},"review_status":"adjudicated","source_group":"source-001"}
 ```
 
-`conversation_id`, `conversation`, and `final_label` are the required training fields: the model learns to classify the full conversation into `final_label`. `normalized_text` and `language` are descriptive columns; preprocessing is performed from `conversation`. The indicator columns (`gender_target` through `threatened_disclosure`) are annotation/scoring fields retained in the dataset, but the current classifier does **not** train on or use them for its prediction. They are useful for indicator-level analysis and can be used later if HARAYA adds a separate indicator-scoring training objective. `source_type` records dataset provenance. The evaluation metrics (accuracy, precision, recall, and F1) are calculated by comparing held-out predictions with `final_label`; they are not read from the indicator columns.
+From the `backend` directory, evaluate the current rule/structure/cue detector:
 
-For example:
-
-```csv
-conversation_id,conversation,normalized_text,language,gender_target,sexual_content,physical_harm,intimidation,repeated_contact,after_refusal,monitoring_pursuit,misogynistic,sexist,homophobic,transphobic,actual_disclosure,threatened_disclosure,final_label,source_type
-chat-001,"A: Please stop messaging me. B: I will keep contacting you.",a please stop messaging me b i will keep contacting you,English,0,0,0,1,3,3,0,0,0,0,0,0,0,Incessant Messaging,expert_reviewed
-chat-002,"A: Good luck on your exam! B: Thanks!",a good luck on your exam b thanks,English,0,0,0,0,0,0,0,0,0,0,0,0,0,Non-Harassment,expert_reviewed
+```powershell
+.\.venv\Scripts\python.exe -m app.evaluate_indicators --dataset .\data\your_annotations.jsonl --output .\evaluation\indicators.json
 ```
 
-Start with `backend/data/dataset_template.csv`. Indicator annotations use numeric scores (the current dataset uses values from 0 to 3); retain the same annotation scale consistently across the dataset. Optional `data_origin` and `validation_status` provenance columns are also recorded in the evaluation report when present. Labels must match a category in `backend/data/legal_rules.json` (including `Non-Harassment`). The trainer also accepts the alternate columns `text` and `label`, or a message-per-row dataset with `conversation_id`, `speaker`, `text`, and `label` (plus optional `order`). Provide at least two distinct conversations for every label so each label can appear in both the training and held-out test sets. The split is stratified and keeps each conversation wholly in one partition.
+By default this evaluates structural and text-cue signals without loading the mBERT encoder. To include mBERT similarity (and download/load its model if needed), add `--with-mbert`. The report includes precision, recall, F1, accuracy, and confusion counts per indicator plus micro/macro summaries. This command evaluates only; it does not train a model or change app predictions. The existing detector still uses its current fixed patterns, thresholds, and scoring rules.
 
-From the `backend` directory, run:
+Have reviewers use a written annotation guide, keep evidence for positive/unclear labels, and adjudicate disagreements. Split evaluation data by source or related-conversation group when comparing future versions; near-duplicates across sets inflate results. Keep a final held-out set untouched during rule tuning. These metrics measure agreement with the annotations, not legal validity.
+
+### Optional direct-category classifier baseline
+
+The separate `backend/app/train.py` command remains a single-label conversation classifier. It requires `conversation_id`, conversation text, and a `final_label` from `legal_rules.json`; it does not learn from indicator columns. This can be used as a research baseline, but it is not the indicator-first workflow above.
 
 ```powershell
 .\.venv\Scripts\python.exe -m app.train --dataset .\csv\your_dataset.csv --output-dir .\models\haraya-classifier
 ```
 
-The command fine-tunes mBERT, prints accuracy and per-label precision/recall/F1 (including macro F1), and saves the model plus `evaluation.json`. The held-out metrics evaluate the classifier, not the overall rule-based legal decision. The trained classifier is contextual evidence only; the rule-based legal scoring engine still makes the final prediction. To use the saved classifier in the app, set `HARAYA_CLASSIFIER_ID=backend/models/haraya-classifier` in the root `.env` and restart the backend. Keep the evaluation set separate from any later model or rule tuning to avoid optimistic metrics.
+The repository includes a converter for the source CSV:
+
+```powershell
+.\.venv\Scripts\python.exe -m app.prepare_classifier_dataset --input .\csv\HARAYA_Gender_Harassment_Clean_250_Dataset.csv --output .\csv\HARAYA_Gender_Harassment_Classifier_250.csv
+```
+
+This creates a 250-row direct-category baseline dataset by mapping source labels to `legal_rules.json` categories. The generated data is marked for expert review and should not be treated as a validated legal dataset.
 
 ### Tests
 
