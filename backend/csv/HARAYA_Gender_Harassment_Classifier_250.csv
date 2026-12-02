@@ -1,0 +1,251 @@
+conversation_id,conversation,final_label,data_origin,validation_status
+HARAYA-REC-0001,Babae ka lang kaya wala kang karapatan mag-desisyon sa technical project na 'to 🙄,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0002,"Bakit ba pinapayagan mag-drive ang mga babae, palaging sanhi ng abala sa daan 🤦‍♀️",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0003,Bumalik ka na lang sa kusina at magluto kesa magmarunong sa gaming stream lol 🤣,Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0004,Dapat sa mga babaeng tulad mo binabugbog para matuto lumugar sa lipunan! 👊💥,Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0005,"Walang silbi ang mga babae sa opisina, pampabagal lang ng trabaho smh 🤦‍♂️",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0006,Porket maganda akala mo maipapasa mo 'tong subject na 'to nang walang ginagawa? 😒,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0007,Nakuha mo lang yang promotion kasi babae ka at kailangan ng quota hmpk 🙄,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0008,"Umayos ka ng kilos mo, hindi bagay sa babae ang maingay at reklamador tsk 😤",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0009,"Wala talagang alam sa politika ang mga babae, puro kaartehan lang alam niyo 💅",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0010,Mag-alaga ka na lang ng anak kesa magpanggap na magaling na coder fr fr 🧢,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0011,Magkano ka ba sa isang gabi? Pokpok ka naman talaga eh 🤮🔞,Unwanted Sexual Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0012,"Send nudes naman dyan sis, bakit ba ayaw mo mag-reply sa PM ko? 🔞🥺",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0013,Pakalat ko nudes mo sa GC kapag hindi ka pumayag makipag-date sa akin ngayon 😡⚠️,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0014,"Sarap mo naman angkinin, magkano bayad sa tulad mong nagmamaganda 🤮🔞",Unwanted Sexual Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0015,I-send mo picture mo nang walang damit o ipapakalat ko video mo online 🚨🔞 smh,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0016,"Kadiri kayong mga bakla, hindi kayo dapat pinapayagan mag-turo sa paaralan 🤮🚫 smh",Homophobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0017,"Sobrang papansin netong bakla na 'to, sarap ireport para ma-ban habang buhay 🛑 smh",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0018,"Huwag ka na mag-post ng pics, mukha kang lalaki na nag-wig tomboy pwe! 🤮👎 smh",Transphobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0019,"Hindi ka naman totoong babae, trans ka lang na nagpapanggap sa TikTok baduy 👎 smh",Transphobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0020,"Mga salot sa lipunan ang mga tulad ninyong tomboy at bakla, lumayas kayo dito 😤 smh",Homophobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0021,"Abangan kita sa labas ng opisina niyo mamaya, tingnan natin tapang mo! 👊💣 smh",Physical Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0022,"Pag nakita kita sa QC, susuntukin talaga kita sa mukha tandaan mo 'yan 😡💥 smh",Physical Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0023,"Kahit block mo pa ako sa IG, gagawa at gagawa ako ng bagong account para kulitin ka 📲🤪 smh",Cyberstalking,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0024,Araw-araw kong binabantayan kung saan ka pumupunta kahit ayaw mo sa akin 👀 smh,Cyberstalking,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0025,"Kapag nagsumbong ka sa pulis, sisiguraduhin kong magsisisi ka habang buhay ⚠️🚨 smh",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0026,I-doxx na natin 'to! Eto address niya: Block 4 Lot 12 QC. Sugurin niyo na! 🏠💣 smh,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0027,Ip-post ko phone number 0917-888-9999 at private photos mo sa FB group ngayon din 📲🚨 smh,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0028,"Pang-sampung message ko na 'to ngayon araw, bakit hindi mo ako sinasagot sa DM? 🥺 smh",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0029,"Tigilan mo na ako, ayaw ko na makipag-usap sayo please stop messaging me! 🛑 fr fr",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0030,Aray kape! Shokot na shokot si acai sa mga kuda mong charotism 💅✨ gorabells na tayo 💖 fr fr,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0031,"Luz Valdez ka gurl, tigilan mo na pagmamasid sa accounts ng ex mo habang buhay! 💅🤭 fr fr",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0032,"Bonggaclita ang outfit ni acai today, pakak na pakak sa awrahan ✨💅 slay ka dyan sis! fr fr",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0033,"Wit ko bet ang drama mo gurl, kaloka ka masyadong pampam sa timeline 💅🙄 fr fr",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0034,"She is just another dumb female who got her job through quotas, completely useless 🙄🥱 fr fr",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0035,"Stop sending me your pictures, I told you five times already to leave me alone! 🛑😤 fr fr",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0036,"If you don't delete that post right now, I will leak your private photos online ⚠️🚨 fr fr",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0037,"Women shouldn't be allowed in technical leadership roles, they lack logic period. fr fr",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0038,ganda ng post mo sis! continuous support for your vlog ❤️✨ labyu loadss xoxo 😘 fr fr,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0039,ang galing mo po sumayaw idolo! Keep it up 🔥💯 idol din kita sobra 👏🙌 fr fr,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0040,Salamat po sa tulong at gabay sa aming project team 🙏✨ god bless u po always! 😇 fr fr,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0041,"Nakakabadtrip talaga mga feelingera sa office, akala mo kung sino ganda 😤 smh 😒 fr fr",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0042,Hoy! Babae ka lang kaya wala kang karapatan mag-desisyon sa technical project na 'to 🙄 period.,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0043,"Hoy! Bakit ba pinapayagan mag-drive ang mga babae, palaging sanhi ng abala sa daan 🤦‍♀️ period.",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0044,Hoy! Bumalik ka na lang sa kusina at magluto kesa magmarunong sa gaming stream lol 🤣 period.,Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0045,Hoy! Dapat sa mga babaeng tulad mo binabugbog para matuto lumugar sa lipunan! 👊💥 period.,Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0046,"Hoy! Walang silbi ang mga babae sa opisina, pampabagal lang ng trabaho smh 🤦‍♂️ period.",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0047,Hoy! Porket maganda akala mo maipapasa mo 'tong subject na 'to nang walang ginagawa? 😒 period.,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0048,Hoy! Nakuha mo lang yang promotion kasi babae ka at kailangan ng quota hmpk 🙄 period.,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0049,"Hoy! Umayos ka ng kilos mo, hindi bagay sa babae ang maingay at reklamador tsk 😤 period.",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0050,"Hoy! Wala talagang alam sa politika ang mga babae, puro kaartehan lang alam niyo 💅 period.",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0051,Hoy! Mag-alaga ka na lang ng anak kesa magpanggap na magaling na coder fr fr 🧢 period.,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0052,Hoy! Magkano ka ba sa isang gabi? Pokpok ka naman talaga eh 🤮🔞 period.,Unwanted Sexual Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0053,"Hoy! Send nudes naman dyan sis, bakit ba ayaw mo mag-reply sa PM ko? 🔞🥺 period.",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0054,Hoy! Pakalat ko nudes mo sa GC kapag hindi ka pumayag makipag-date sa akin ngayon 😡⚠️ period.,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0055,"Hoy! Sarap mo naman angkinin, magkano bayad sa tulad mong nagmamaganda 🤮🔞 period.",Unwanted Sexual Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0056,Hoy! I-send mo picture mo nang walang damit o ipapakalat ko video mo online 🚨🔞 tsk tsk,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0057,"Hoy! Kadiri kayong mga bakla, hindi kayo dapat pinapayagan mag-turo sa paaralan 🤮🚫 tsk tsk",Homophobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0058,"Hoy! Sobrang papansin netong bakla na 'to, sarap ireport para ma-ban habang buhay 🛑 tsk tsk",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0059,"Hoy! Huwag ka na mag-post ng pics, mukha kang lalaki na nag-wig tomboy pwe! 🤮👎 tsk tsk",Transphobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0060,"Hoy! Hindi ka naman totoong babae, trans ka lang na nagpapanggap sa TikTok baduy 👎 tsk tsk",Transphobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0061,"Hoy! Mga salot sa lipunan ang mga tulad ninyong tomboy at bakla, lumayas kayo dito 😤 tsk tsk",Homophobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0062,"Hoy! Abangan kita sa labas ng opisina niyo mamaya, tingnan natin tapang mo! 👊💣 tsk tsk",Physical Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0063,"Hoy! Pag nakita kita sa QC, susuntukin talaga kita sa mukha tandaan mo 'yan 😡💥 tsk tsk",Physical Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0064,"Hoy! Kahit block mo pa ako sa IG, gagawa at gagawa ako ng bagong account para kulitin ka 📲🤪 tsk tsk",Cyberstalking,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0065,Hoy! Araw-araw kong binabantayan kung saan ka pumupunta kahit ayaw mo sa akin 👀 tsk tsk,Cyberstalking,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0066,"Hoy! Kapag nagsumbong ka sa pulis, sisiguraduhin kong magsisisi ka habang buhay ⚠️🚨 tsk tsk",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0067,Hoy! I-doxx na natin 'to! Eto address niya: Block 4 Lot 12 QC. Sugurin niyo na! 🏠💣 tsk tsk,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0068,Hoy! Ip-post ko phone number 0917-888-9999 at private photos mo sa FB group ngayon din 📲🚨 tsk tsk,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0069,"Hoy! Pang-sampung message ko na 'to ngayon araw, bakit hindi mo ako sinasagot sa DM? 🥺 tsk tsk",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0070,"Hoy! Tigilan mo na ako, ayaw ko na makipag-usap sayo please stop messaging me! 🛑 lol",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0071,Hoy! Aray kape! Shokot na shokot si acai sa mga kuda mong charotism 💅✨ gorabells na tayo 💖 lol,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0072,"Hoy! Luz Valdez ka gurl, tigilan mo na pagmamasid sa accounts ng ex mo habang buhay! 💅🤭 lol",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0073,"Hoy! Bonggaclita ang outfit ni acai today, pakak na pakak sa awrahan ✨💅 slay ka dyan sis! lol",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0074,"Hoy! Wit ko bet ang drama mo gurl, kaloka ka masyadong pampam sa timeline 💅🙄 lol",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0075,"Hoy! She is just another dumb female who got her job through quotas, completely useless 🙄🥱 lol",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0076,"Hoy! Stop sending me your pictures, I told you five times already to leave me alone! 🛑😤 lol",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0077,"Hoy! If you don't delete that post right now, I will leak your private photos online ⚠️🚨 lol",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0078,"Hoy! Women shouldn't be allowed in technical leadership roles, they lack logic period. lol",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0079,Hoy! ganda ng post mo sis! continuous support for your vlog ❤️✨ labyu loadss xoxo 😘 lol,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0080,Hoy! ang galing mo po sumayaw idolo! Keep it up 🔥💯 idol din kita sobra 👏🙌 lol,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0081,Hoy! Salamat po sa tulong at gabay sa aming project team 🙏✨ god bless u po always! 😇 lol,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0082,"Hoy! Nakakabadtrip talaga mga feelingera sa office, akala mo kung sino ganda 😤 smh 😒 lol",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0083,Advice lang: Babae ka lang kaya wala kang karapatan mag-desisyon sa technical project na 'to 🙄 🤦‍♀️,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0084,"Advice lang: Bakit ba pinapayagan mag-drive ang mga babae, palaging sanhi ng abala sa daan 🤦‍♀️ 🤦‍♀️",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0085,Advice lang: Bumalik ka na lang sa kusina at magluto kesa magmarunong sa gaming stream lol 🤣 🤦‍♀️,Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0086,Advice lang: Dapat sa mga babaeng tulad mo binabugbog para matuto lumugar sa lipunan! 👊💥 🤦‍♀️,Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0087,"Advice lang: Walang silbi ang mga babae sa opisina, pampabagal lang ng trabaho smh 🤦‍♂️ 🤦‍♀️",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0088,Advice lang: Porket maganda akala mo maipapasa mo 'tong subject na 'to nang walang ginagawa? 😒 🤦‍♀️,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0089,Advice lang: Nakuha mo lang yang promotion kasi babae ka at kailangan ng quota hmpk 🙄 🤦‍♀️,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0090,"Advice lang: Umayos ka ng kilos mo, hindi bagay sa babae ang maingay at reklamador tsk 😤 🤦‍♀️",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0091,"Advice lang: Wala talagang alam sa politika ang mga babae, puro kaartehan lang alam niyo 💅 🤦‍♀️",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0092,Advice lang: Mag-alaga ka na lang ng anak kesa magpanggap na magaling na coder fr fr 🧢 🤦‍♀️,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0093,Advice lang: Magkano ka ba sa isang gabi? Pokpok ka naman talaga eh 🤮🔞 🤦‍♀️,Unwanted Sexual Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0094,"Advice lang: Send nudes naman dyan sis, bakit ba ayaw mo mag-reply sa PM ko? 🔞🥺 🤦‍♀️",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0095,Advice lang: Pakalat ko nudes mo sa GC kapag hindi ka pumayag makipag-date sa akin ngayon 😡⚠️ 🤦‍♀️,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0096,"Advice lang: Sarap mo naman angkinin, magkano bayad sa tulad mong nagmamaganda 🤮🔞 🤦‍♀️",Unwanted Sexual Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0097,Advice lang: I-send mo picture mo nang walang damit o ipapakalat ko video mo online 🚨🔞 🙄,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0098,"Advice lang: Kadiri kayong mga bakla, hindi kayo dapat pinapayagan mag-turo sa paaralan 🤮🚫 🙄",Homophobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0099,"Advice lang: Sobrang papansin netong bakla na 'to, sarap ireport para ma-ban habang buhay 🛑 🙄",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0100,"Advice lang: Huwag ka na mag-post ng pics, mukha kang lalaki na nag-wig tomboy pwe! 🤮👎 🙄",Transphobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0101,"Advice lang: Hindi ka naman totoong babae, trans ka lang na nagpapanggap sa TikTok baduy 👎 🙄",Transphobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0102,"Advice lang: Mga salot sa lipunan ang mga tulad ninyong tomboy at bakla, lumayas kayo dito 😤 🙄",Homophobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0103,"Advice lang: Abangan kita sa labas ng opisina niyo mamaya, tingnan natin tapang mo! 👊💣 🙄",Physical Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0104,"Advice lang: Pag nakita kita sa QC, susuntukin talaga kita sa mukha tandaan mo 'yan 😡💥 🙄",Physical Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0105,"Advice lang: Kahit block mo pa ako sa IG, gagawa at gagawa ako ng bagong account para kulitin ka 📲🤪 🙄",Cyberstalking,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0106,Advice lang: Araw-araw kong binabantayan kung saan ka pumupunta kahit ayaw mo sa akin 👀 🙄,Cyberstalking,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0107,"Advice lang: Kapag nagsumbong ka sa pulis, sisiguraduhin kong magsisisi ka habang buhay ⚠️🚨 🙄",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0108,Advice lang: I-doxx na natin 'to! Eto address niya: Block 4 Lot 12 QC. Sugurin niyo na! 🏠💣 🙄,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0109,Advice lang: Ip-post ko phone number 0917-888-9999 at private photos mo sa FB group ngayon din 📲🚨 🙄,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0110,"Advice lang: Pang-sampung message ko na 'to ngayon araw, bakit hindi mo ako sinasagot sa DM? 🥺 🙄",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0111,"Advice lang: Tigilan mo na ako, ayaw ko na makipag-usap sayo please stop messaging me! 🛑 😤",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0112,Advice lang: Aray kape! Shokot na shokot si acai sa mga kuda mong charotism 💅✨ gorabells na tayo 💖 😤,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0113,"Advice lang: Luz Valdez ka gurl, tigilan mo na pagmamasid sa accounts ng ex mo habang buhay! 💅🤭 😤",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0114,"Advice lang: Bonggaclita ang outfit ni acai today, pakak na pakak sa awrahan ✨💅 slay ka dyan sis! 😤",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0115,"Advice lang: Wit ko bet ang drama mo gurl, kaloka ka masyadong pampam sa timeline 💅🙄 😤",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0116,"Advice lang: She is just another dumb female who got her job through quotas, completely useless 🙄🥱 😤",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0117,"Advice lang: Stop sending me your pictures, I told you five times already to leave me alone! 🛑😤 😤",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0118,"Advice lang: If you don't delete that post right now, I will leak your private photos online ⚠️🚨 😤",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0119,"Advice lang: Women shouldn't be allowed in technical leadership roles, they lack logic period. 😤",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0120,Advice lang: ganda ng post mo sis! continuous support for your vlog ❤️✨ labyu loadss xoxo 😘 😤,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0121,Advice lang: ang galing mo po sumayaw idolo! Keep it up 🔥💯 idol din kita sobra 👏🙌 😤,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0122,Advice lang: Salamat po sa tulong at gabay sa aming project team 🙏✨ god bless u po always! 😇 😤,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0123,"Advice lang: Nakakabadtrip talaga mga feelingera sa office, akala mo kung sino ganda 😤 smh 😒 😤",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0124,"FYI, Babae ka lang kaya wala kang karapatan mag-desisyon sa technical project na 'to 🙄 🙏",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0125,"FYI, Bakit ba pinapayagan mag-drive ang mga babae, palaging sanhi ng abala sa daan 🤦‍♀️ 🙏",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0126,"FYI, Bumalik ka na lang sa kusina at magluto kesa magmarunong sa gaming stream lol 🤣 🙏",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0127,"FYI, Dapat sa mga babaeng tulad mo binabugbog para matuto lumugar sa lipunan! 👊💥 🙏",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0128,"FYI, Walang silbi ang mga babae sa opisina, pampabagal lang ng trabaho smh 🤦‍♂️ 🙏",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0129,"FYI, Porket maganda akala mo maipapasa mo 'tong subject na 'to nang walang ginagawa? 😒 🙏",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0130,"FYI, Nakuha mo lang yang promotion kasi babae ka at kailangan ng quota hmpk 🙄 🙏",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0131,"FYI, Umayos ka ng kilos mo, hindi bagay sa babae ang maingay at reklamador tsk 😤 🙏",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0132,"FYI, Wala talagang alam sa politika ang mga babae, puro kaartehan lang alam niyo 💅 🙏",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0133,"FYI, Mag-alaga ka na lang ng anak kesa magpanggap na magaling na coder fr fr 🧢 🙏",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0134,"FYI, Magkano ka ba sa isang gabi? Pokpok ka naman talaga eh 🤮🔞 🙏",Unwanted Sexual Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0135,"FYI, Send nudes naman dyan sis, bakit ba ayaw mo mag-reply sa PM ko? 🔞🥺 🙏",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0136,"FYI, Pakalat ko nudes mo sa GC kapag hindi ka pumayag makipag-date sa akin ngayon 😡⚠️ 🙏",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0137,"FYI, Sarap mo naman angkinin, magkano bayad sa tulad mong nagmamaganda 🤮🔞 🙏",Unwanted Sexual Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0138,"FYI, I-send mo picture mo nang walang damit o ipapakalat ko video mo online 🚨🔞",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0139,"FYI, Kadiri kayong mga bakla, hindi kayo dapat pinapayagan mag-turo sa paaralan 🤮🚫",Homophobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0140,"FYI, Sobrang papansin netong bakla na 'to, sarap ireport para ma-ban habang buhay 🛑",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0141,"FYI, Huwag ka na mag-post ng pics, mukha kang lalaki na nag-wig tomboy pwe! 🤮👎",Transphobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0142,"FYI, Hindi ka naman totoong babae, trans ka lang na nagpapanggap sa TikTok baduy 👎",Transphobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0143,"FYI, Mga salot sa lipunan ang mga tulad ninyong tomboy at bakla, lumayas kayo dito 😤",Homophobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0144,"FYI, Abangan kita sa labas ng opisina niyo mamaya, tingnan natin tapang mo! 👊💣",Physical Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0145,"FYI, Pag nakita kita sa QC, susuntukin talaga kita sa mukha tandaan mo 'yan 😡💥",Physical Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0146,"FYI, Kahit block mo pa ako sa IG, gagawa at gagawa ako ng bagong account para kulitin ka 📲🤪",Cyberstalking,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0147,"FYI, Araw-araw kong binabantayan kung saan ka pumupunta kahit ayaw mo sa akin 👀",Cyberstalking,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0148,"FYI, Kapag nagsumbong ka sa pulis, sisiguraduhin kong magsisisi ka habang buhay ⚠️🚨",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0149,"FYI, I-doxx na natin 'to! Eto address niya: Block 4 Lot 12 QC. Sugurin niyo na! 🏠💣",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0150,"FYI, Ip-post ko phone number 0917-888-9999 at private photos mo sa FB group ngayon din 📲🚨",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0151,"FYI, Pang-sampung message ko na 'to ngayon araw, bakit hindi mo ako sinasagot sa DM? 🥺",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0152,"FYI, Tigilan mo na ako, ayaw ko na makipag-usap sayo please stop messaging me! 🛑 smh",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0153,"FYI, Aray kape! Shokot na shokot si acai sa mga kuda mong charotism 💅✨ gorabells na tayo 💖 smh",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0154,"FYI, Luz Valdez ka gurl, tigilan mo na pagmamasid sa accounts ng ex mo habang buhay! 💅🤭 smh",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0155,"FYI, Bonggaclita ang outfit ni acai today, pakak na pakak sa awrahan ✨💅 slay ka dyan sis! smh",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0156,"FYI, Wit ko bet ang drama mo gurl, kaloka ka masyadong pampam sa timeline 💅🙄 smh",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0157,"FYI, She is just another dumb female who got her job through quotas, completely useless 🙄🥱 smh",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0158,"FYI, Stop sending me your pictures, I told you five times already to leave me alone! 🛑😤 smh",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0159,"FYI, If you don't delete that post right now, I will leak your private photos online ⚠️🚨 smh",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0160,"FYI, Women shouldn't be allowed in technical leadership roles, they lack logic period. smh",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0161,"FYI, ganda ng post mo sis! continuous support for your vlog ❤️✨ labyu loadss xoxo 😘 smh",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0162,"FYI, ang galing mo po sumayaw idolo! Keep it up 🔥💯 idol din kita sobra 👏🙌 smh",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0163,"FYI, Salamat po sa tulong at gabay sa aming project team 🙏✨ god bless u po always! 😇 smh",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0164,"FYI, Nakakabadtrip talaga mga feelingera sa office, akala mo kung sino ganda 😤 smh 😒 smh",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0165,Tigilan mo na: Babae ka lang kaya wala kang karapatan mag-desisyon sa technical project na 'to 🙄 fr fr,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0166,"Tigilan mo na: Bakit ba pinapayagan mag-drive ang mga babae, palaging sanhi ng abala sa daan 🤦‍♀️ fr fr",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0167,Tigilan mo na: Bumalik ka na lang sa kusina at magluto kesa magmarunong sa gaming stream lol 🤣 fr fr,Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0168,Tigilan mo na: Dapat sa mga babaeng tulad mo binabugbog para matuto lumugar sa lipunan! 👊💥 fr fr,Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0169,"Tigilan mo na: Walang silbi ang mga babae sa opisina, pampabagal lang ng trabaho smh 🤦‍♂️ fr fr",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0170,Tigilan mo na: Porket maganda akala mo maipapasa mo 'tong subject na 'to nang walang ginagawa? 😒 fr fr,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0171,Tigilan mo na: Nakuha mo lang yang promotion kasi babae ka at kailangan ng quota hmpk 🙄 fr fr,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0172,"Tigilan mo na: Umayos ka ng kilos mo, hindi bagay sa babae ang maingay at reklamador tsk 😤 fr fr",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0173,"Tigilan mo na: Wala talagang alam sa politika ang mga babae, puro kaartehan lang alam niyo 💅 fr fr",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0174,Tigilan mo na: Mag-alaga ka na lang ng anak kesa magpanggap na magaling na coder fr fr 🧢 fr fr,Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0175,Tigilan mo na: Magkano ka ba sa isang gabi? Pokpok ka naman talaga eh 🤮🔞 fr fr,Unwanted Sexual Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0176,"Tigilan mo na: Send nudes naman dyan sis, bakit ba ayaw mo mag-reply sa PM ko? 🔞🥺 fr fr",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0177,Tigilan mo na: Pakalat ko nudes mo sa GC kapag hindi ka pumayag makipag-date sa akin ngayon 😡⚠️ fr fr,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0178,"Tigilan mo na: Sarap mo naman angkinin, magkano bayad sa tulad mong nagmamaganda 🤮🔞 fr fr",Unwanted Sexual Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0179,Tigilan mo na: I-send mo picture mo nang walang damit o ipapakalat ko video mo online 🚨🔞 period.,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0180,"Tigilan mo na: Kadiri kayong mga bakla, hindi kayo dapat pinapayagan mag-turo sa paaralan 🤮🚫 period.",Homophobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0181,"Tigilan mo na: Sobrang papansin netong bakla na 'to, sarap ireport para ma-ban habang buhay 🛑 period.",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0182,"Tigilan mo na: Huwag ka na mag-post ng pics, mukha kang lalaki na nag-wig tomboy pwe! 🤮👎 period.",Transphobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0183,"Tigilan mo na: Hindi ka naman totoong babae, trans ka lang na nagpapanggap sa TikTok baduy 👎 period.",Transphobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0184,"Tigilan mo na: Mga salot sa lipunan ang mga tulad ninyong tomboy at bakla, lumayas kayo dito 😤 period.",Homophobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0185,"Tigilan mo na: Abangan kita sa labas ng opisina niyo mamaya, tingnan natin tapang mo! 👊💣 period.",Physical Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0186,"Tigilan mo na: Pag nakita kita sa QC, susuntukin talaga kita sa mukha tandaan mo 'yan 😡💥 period.",Physical Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0187,"Tigilan mo na: Kahit block mo pa ako sa IG, gagawa at gagawa ako ng bagong account para kulitin ka 📲🤪 period.",Cyberstalking,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0188,Tigilan mo na: Araw-araw kong binabantayan kung saan ka pumupunta kahit ayaw mo sa akin 👀 period.,Cyberstalking,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0189,"Tigilan mo na: Kapag nagsumbong ka sa pulis, sisiguraduhin kong magsisisi ka habang buhay ⚠️🚨 period.",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0190,Tigilan mo na: I-doxx na natin 'to! Eto address niya: Block 4 Lot 12 QC. Sugurin niyo na! 🏠💣 period.,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0191,Tigilan mo na: Ip-post ko phone number 0917-888-9999 at private photos mo sa FB group ngayon din 📲🚨 period.,Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0192,"Tigilan mo na: Pang-sampung message ko na 'to ngayon araw, bakit hindi mo ako sinasagot sa DM? 🥺 period.",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0193,"Tigilan mo na: Tigilan mo na ako, ayaw ko na makipag-usap sayo please stop messaging me! 🛑 tsk tsk",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0194,Tigilan mo na: Aray kape! Shokot na shokot si acai sa mga kuda mong charotism 💅✨ gorabells na tayo 💖 tsk tsk,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0195,"Tigilan mo na: Luz Valdez ka gurl, tigilan mo na pagmamasid sa accounts ng ex mo habang buhay! 💅🤭 tsk tsk",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0196,"Tigilan mo na: Bonggaclita ang outfit ni acai today, pakak na pakak sa awrahan ✨💅 slay ka dyan sis! tsk tsk",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0197,"Tigilan mo na: Wit ko bet ang drama mo gurl, kaloka ka masyadong pampam sa timeline 💅🙄 tsk tsk",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0198,"Tigilan mo na: She is just another dumb female who got her job through quotas, completely useless 🙄🥱 tsk tsk",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0199,"Tigilan mo na: Stop sending me your pictures, I told you five times already to leave me alone! 🛑😤 tsk tsk",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0200,"Tigilan mo na: If you don't delete that post right now, I will leak your private photos online ⚠️🚨 tsk tsk",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0201,"Tigilan mo na: Women shouldn't be allowed in technical leadership roles, they lack logic period. tsk tsk",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0202,Tigilan mo na: ganda ng post mo sis! continuous support for your vlog ❤️✨ labyu loadss xoxo 😘 tsk tsk,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0203,Tigilan mo na: ang galing mo po sumayaw idolo! Keep it up 🔥💯 idol din kita sobra 👏🙌 tsk tsk,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0204,Tigilan mo na: Salamat po sa tulong at gabay sa aming project team 🙏✨ god bless u po always! 😇 tsk tsk,Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0205,"Tigilan mo na: Nakakabadtrip talaga mga feelingera sa office, akala mo kung sino ganda 😤 smh 😒 tsk tsk",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0206,"Honestly, Babae ka lang kaya wala kang karapatan mag-desisyon sa technical project na 'to 🙄 lol",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0207,"Honestly, Bakit ba pinapayagan mag-drive ang mga babae, palaging sanhi ng abala sa daan 🤦‍♀️ lol",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0208,"Honestly, Bumalik ka na lang sa kusina at magluto kesa magmarunong sa gaming stream lol 🤣 lol",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0209,"Honestly, Dapat sa mga babaeng tulad mo binabugbog para matuto lumugar sa lipunan! 👊💥 lol",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0210,"Honestly, Walang silbi ang mga babae sa opisina, pampabagal lang ng trabaho smh 🤦‍♂️ lol",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0211,"Honestly, Porket maganda akala mo maipapasa mo 'tong subject na 'to nang walang ginagawa? 😒 lol",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0212,"Honestly, Nakuha mo lang yang promotion kasi babae ka at kailangan ng quota hmpk 🙄 lol",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0213,"Honestly, Umayos ka ng kilos mo, hindi bagay sa babae ang maingay at reklamador tsk 😤 lol",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0214,"Honestly, Wala talagang alam sa politika ang mga babae, puro kaartehan lang alam niyo 💅 lol",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0215,"Honestly, Mag-alaga ka na lang ng anak kesa magpanggap na magaling na coder fr fr 🧢 lol",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0216,"Honestly, Magkano ka ba sa isang gabi? Pokpok ka naman talaga eh 🤮🔞 lol",Unwanted Sexual Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0217,"Honestly, Send nudes naman dyan sis, bakit ba ayaw mo mag-reply sa PM ko? 🔞🥺 lol",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0218,"Honestly, Pakalat ko nudes mo sa GC kapag hindi ka pumayag makipag-date sa akin ngayon 😡⚠️ lol",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0219,"Honestly, Sarap mo naman angkinin, magkano bayad sa tulad mong nagmamaganda 🤮🔞 lol",Unwanted Sexual Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0220,"Honestly, I-send mo picture mo nang walang damit o ipapakalat ko video mo online 🚨🔞 🤦‍♀️",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0221,"Honestly, Kadiri kayong mga bakla, hindi kayo dapat pinapayagan mag-turo sa paaralan 🤮🚫 🤦‍♀️",Homophobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0222,"Honestly, Sobrang papansin netong bakla na 'to, sarap ireport para ma-ban habang buhay 🛑 🤦‍♀️",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0223,"Honestly, Huwag ka na mag-post ng pics, mukha kang lalaki na nag-wig tomboy pwe! 🤮👎 🤦‍♀️",Transphobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0224,"Honestly, Hindi ka naman totoong babae, trans ka lang na nagpapanggap sa TikTok baduy 👎 🤦‍♀️",Transphobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0225,"Honestly, Mga salot sa lipunan ang mga tulad ninyong tomboy at bakla, lumayas kayo dito 😤 🤦‍♀️",Homophobic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0226,"Honestly, Abangan kita sa labas ng opisina niyo mamaya, tingnan natin tapang mo! 👊💣 🤦‍♀️",Physical Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0227,"Honestly, Pag nakita kita sa QC, susuntukin talaga kita sa mukha tandaan mo 'yan 😡💥 🤦‍♀️",Physical Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0228,"Honestly, Kahit block mo pa ako sa IG, gagawa at gagawa ako ng bagong account para kulitin ka 📲🤪 🤦‍♀️",Cyberstalking,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0229,"Honestly, Araw-araw kong binabantayan kung saan ka pumupunta kahit ayaw mo sa akin 👀 🤦‍♀️",Cyberstalking,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0230,"Honestly, Kapag nagsumbong ka sa pulis, sisiguraduhin kong magsisisi ka habang buhay ⚠️🚨 🤦‍♀️",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0231,"Honestly, I-doxx na natin 'to! Eto address niya: Block 4 Lot 12 QC. Sugurin niyo na! 🏠💣 🤦‍♀️",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0232,"Honestly, Ip-post ko phone number 0917-888-9999 at private photos mo sa FB group ngayon din 📲🚨 🤦‍♀️",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0233,"Honestly, Pang-sampung message ko na 'to ngayon araw, bakit hindi mo ako sinasagot sa DM? 🥺 🤦‍♀️",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0234,"Honestly, Tigilan mo na ako, ayaw ko na makipag-usap sayo please stop messaging me! 🛑 🙄",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0235,"Honestly, Aray kape! Shokot na shokot si acai sa mga kuda mong charotism 💅✨ gorabells na tayo 💖 🙄",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0236,"Honestly, Luz Valdez ka gurl, tigilan mo na pagmamasid sa accounts ng ex mo habang buhay! 💅🤭 🙄",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0237,"Honestly, Bonggaclita ang outfit ni acai today, pakak na pakak sa awrahan ✨💅 slay ka dyan sis! 🙄",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0238,"Honestly, Wit ko bet ang drama mo gurl, kaloka ka masyadong pampam sa timeline 💅🙄 🙄",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0239,"Honestly, She is just another dumb female who got her job through quotas, completely useless 🙄🥱 🙄",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0240,"Honestly, Stop sending me your pictures, I told you five times already to leave me alone! 🛑😤 🙄",Incessant Messaging,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0241,"Honestly, If you don't delete that post right now, I will leak your private photos online ⚠️🚨 🙄",Unauthorized Sharing of Personal Information,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0242,"Honestly, Women shouldn't be allowed in technical leadership roles, they lack logic period. 🙄",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0243,"Honestly, ganda ng post mo sis! continuous support for your vlog ❤️✨ labyu loadss xoxo 😘 🙄",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0244,"Honestly, ang galing mo po sumayaw idolo! Keep it up 🔥💯 idol din kita sobra 👏🙌 🙄",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0245,"Honestly, Salamat po sa tulong at gabay sa aming project team 🙏✨ god bless u po always! 😇 🙄",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0246,"Honestly, Nakakabadtrip talaga mga feelingera sa office, akala mo kung sino ganda 😤 smh 😒 🙄",Non-Harassment,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0247,"Seryoso, Babae ka lang kaya wala kang karapatan mag-desisyon sa technical project na 'to 🙄 😤",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0248,"Seryoso, Bakit ba pinapayagan mag-drive ang mga babae, palaging sanhi ng abala sa daan 🤦‍♀️ 😤",Sexist Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0249,"Seryoso, Bumalik ka na lang sa kusina at magluto kesa magmarunong sa gaming stream lol 🤣 😤",Misogynistic Remarks/Comments,"synthetic-derived, expert-review-required",pending expert review
+HARAYA-REC-0250,"Seryoso, Dapat sa mga babaeng tulad mo binabugbog para matuto lumugar sa lipunan! 👊💥 😤",Psychological / Emotional Threat,"synthetic-derived, expert-review-required",pending expert review
